@@ -1,0 +1,14 @@
+{
+	"name": "kravcik/adminer",
+	"description": "Custom adminer with IP whitelist",
+	"type": "project",
+	"require": {
+		"dg/adminer-custom": "^3.3"
+	},
+	"authors": [
+		{
+			"name": "Pavel Kravčík",
+			"email": "kravcik@modulservis.cz"
+		}
+	]
+}
