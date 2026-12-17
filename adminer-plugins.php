@@ -11,6 +11,7 @@ return [
 	new AdminerTablesFilter(),
 	new AdminerJsonColumn(),
 	new AdminerDotJs(),
+	new AdminerDumpAnonymize(),
 	new AdminerDumpJson(),
 	new AdminerDumpPhpPrototype(),
 	new AdminerAutocomplete(),
